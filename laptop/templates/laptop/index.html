@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Laptop Specifications</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container {
+            background-color: white;
+            width: 60%;
+            margin: auto;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        p {
+            font-size: 18px;
+            padding: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>My Laptop Specifications</h1>
+
+    <p><b>Computer Name:</b> {{ hostname }}</p>
+    <p><b>Operating System:</b> {{ os }}</p>
+    <p><b>Processor:</b> {{ processor }}</p>
+    <p><b>Architecture:</b> {{ architecture }}</p>
+    <p><b>Python Version:</b> {{ python_version }}</p>
+
+</div>
+
+</body>
+</html>
